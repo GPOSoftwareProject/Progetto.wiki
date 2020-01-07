@@ -1,4 +1,4 @@
-Sezione che comprende tutti i **verbali delle riunioni **tenute per una migliore realizzazione del progetto
+Sezione che comprende tutti i **verbali delle riunioni** tenute per una migliore realizzazione del progetto
 
 ***
 
