@@ -7,16 +7,19 @@ Noi siamo la **InfoMaNoTech**, azienda italiana che si occupa della realizzazion
 
 **STORIA:**
 
+InfoMaNoTech è una tra le più importanti società di realizzazione progetti in Italia ed opera su tutto il territorio nazionale con una chiara mission di inclusione sociale.
+La nostra azienda è nata nel 2007 a Torino grazie al sostegno di Oltre Venture e Fondazione Paideia, i due soci fondatori. Tra il 2008 e il 2014 si è ampliata la compagine sociale di InfoManoTech, che aggrega oggi l’interesse di soggetti fra loro molto diversi ma accomunati dall’unico obiettivo di favorire l’inclusione sociale e l’occupazione attraverso la pratica della creazione di un progetto.
 
 ***
 
 **ETICA:**
 
-
+Vogliamo essere un'azienda chiara, semplice, innovativa e italiana, ispirata alla vita e ai desideri delle persone che credono nel futuro.
 
 ***
 
 **PROGETTI FUTURI:**
+
 
 
 ***
