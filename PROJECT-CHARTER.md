@@ -36,5 +36,13 @@ Per la realizzazione del progetto sono necessari i seguenti attori:
 
 ## 5) AMBITO DEL PROGETTO
 
+_Scomposizione del progetto:_
 
+## 6) ANALISI DEI RISCHI 
+
+## 7) PIANO LOGIO TEMPORALE
+
+## 8) PIANO DEI COSTI
+
+## 9) PROCEDURE DI VERIFICA DELL' AVANZAMENTO LAVORI E DI COMUNICAZIONE
 
