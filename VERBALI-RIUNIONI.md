@@ -4,13 +4,13 @@ Sezione che comprende tutti i **verbali delle riunioni** tenute per una migliore
 
 ## RIUNIONE 1:
 
-DATA: 
+DATA: 13/12/2019
 
-ELENCO PARTECIPANTI: ....
+ELENCO PARTECIPANTI: Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'apice Sara, Cilurzo Francesco.
 
-IDEE PROPOSTE: ....
+IDEE PROPOSTE: Prime idee della realizzazione del progetto. Presentazione idee di progetto, stimata data di consegna del progetto, suddivisione del lavoro fra i membri del gruppo (Ossola Noemi, Cavallone Marco, Muià Marta). 
 
-CONCLUSIONI: ....
+CONCLUSIONI: Accettazione del progetto dell'azienda Clarè Company.
 
 
 ***
