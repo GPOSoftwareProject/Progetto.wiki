@@ -2,7 +2,7 @@ Sezione che comprende tutti i **verbali delle riunioni** tenute per una migliore
 
 ***
 
-## RIUNIONE 1:
+# RIUNIONE 1:
 
 DATA: 13/12/2019
 
