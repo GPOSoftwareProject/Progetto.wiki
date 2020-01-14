@@ -10,7 +10,7 @@ Sezione che comprende tutti i **verbali delle riunioni** tenute per una migliore
 
 ### ELENCO PARTECIPANTI:
 
-Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'apice Sara, Cilurzo Francesco.
+Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'Apice Sara, Cilurzo Francesco.
 
 ### IDEE PROPOSTE:
 
