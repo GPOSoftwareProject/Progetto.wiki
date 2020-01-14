@@ -18,7 +18,7 @@ Prime idee della realizzazione del progetto. Presentazione idee di progetto, sti
 
 ### CONCLUSIONI:
 
-Accettazione del progetto dell'azienda Clarè Company.
+Presa in consegna del progetto dell'azienda Clarè Company.
 
 
 ***
