@@ -19,7 +19,7 @@ Vogliamo essere un'azienda chiara, semplice, innovativa e italiana, ispirata all
 ***
 
 **PROGETTI FUTURI:**
-
+Il nostro progetto futuro comprende l'espansione della nostra azienda a livello internazionale.
 
 
 ***
