@@ -31,8 +31,7 @@ I benefici attesi è possibili consultarli nella sezione `VERBALI`. Essi sono st
 
 Per la realizzazione del progetto sono necessari i seguenti attori:
 
-**foto **
-
+![f](https://github.com/GPOSoftwareProject/Progetto/blob/master/logoDesigner.jpg)
 
 ## 5) AMBITO DEL PROGETTO
 
