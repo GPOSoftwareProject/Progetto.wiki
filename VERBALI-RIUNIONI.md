@@ -23,15 +23,23 @@ Presa in consegna del progetto dell'azienda Clarè Company.
 
 ***
 
-## RIUNIONE 2:
+# RIUNIONE 2:
 
-DATA: **10.10.2019**
+### DATA:
 
-ELENCO PARTECIPANTI: ....
+08/01/2020
 
-IDEE PROPOSTE: ....
+### ELENCO PARTECIPANTI:
 
-CONCLUSIONI: ....
+Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'Apice Sara, Cilurzo Francesco.
+
+### IDEE PROPOSTE:
+
+Medesime della scorsa volta. 
+
+### CONCLUSIONI:
+
+Ossola si incarica di gestire tutto il progetto, quindi nominata project manager. Cavallone si occupa di realizzare il software assegnato dalla Clarè Company, mentre infine Muià si occupa di tutta la parte riguardante la grafica e i contenuti estetici.
 
 
 ***
