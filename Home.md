@@ -15,18 +15,20 @@ _Usa il box laterale per avere un esperienza migliore di navigazione, altrimenti
 ***
 
 [LA NOSTRA AZIENDA](https://github.com/GPOSoftwareProject/Progetto/wiki/LA-NOSTRA-AZIENDA)
-
+`Vieni a scoprire la nostra azienda!`
 ***
 
 
 [PROJECT CHARTER](https://github.com/GPOSoftwareProject/Progetto/wiki/PROJECT-CHARTER)
-
+`Descrizione dettagliata del progetto`
 ***
 
 
 [VERBALI RIUNIONI](https://github.com/GPOSoftwareProject/Progetto/wiki/VERBALI-RIUNIONI)
+`Conclusioni raggiunge`
 
 ***
 
 
 [WORK BREAKDOWN STRUCTURE](https://github.com/GPOSoftwareProject/Progetto/wiki/WORK-BREAKDOWN-STRUCTURE)
+`Scomposizione gerarchica dei ruoli dell' azienda`
