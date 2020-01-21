@@ -20,7 +20,7 @@ Vogliamo essere un'azienda chiara, semplice, innovativa e italiana, ispirata all
 
 **PROGETTI FUTURI:**
 Il nostro progetto futuro comprende l'espansione della nostra azienda a livello internazionale.
-Momentaneamente ci stiamo occupando di un progetto di un nostro cliente l'azienda Clare' Company e ci stiamo impegnando a realizzare le loro richieste nel tempo richiesto 
+Momentaneamente ci stiamo occupando di un progetto di un nostro cliente l'azienda Clare' Company e ci stiamo impegnando a realizzare le loro richieste nel tempo richiesto.
 
 
 ***
