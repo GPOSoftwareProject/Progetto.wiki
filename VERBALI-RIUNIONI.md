@@ -35,11 +35,11 @@ Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'Apice Sara, Cilurzo
 
 ### IDEE PROPOSTE:
 
-Medesime della scorsa volta. 
+Medesime della scorsa riunione. 
 
 ### CONCLUSIONI:
 
-Ossola si incarica di gestire tutto il progetto, quindi nominata project manager. Cavallone si occupa di realizzare il software assegnato dalla Clarè Company, mentre infine Muià si occupa di tutta la parte riguardante la grafica e i contenuti estetici.
+Verifica dell'avanzamento del progetto da parte dell'azienda cliente. Assegnamento dei ruoli. Ossola si incarica di gestire tutto il progetto, quindi nominata project manager. Cavallone si occupa di realizzare il software assegnato dalla Clarè Company, mentre infine Muià si occupa di tutta la parte relativa alla grafica e i contenuti estetici.
 
 
 ***
