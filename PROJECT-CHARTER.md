@@ -38,6 +38,25 @@ Per la realizzazione del progetto sono necessari i seguenti attori:
 
 _Scomposizione del progetto:_
 
+a) Dopo aver ricevuto la richiesta da parte dell' azienda della creazione del software, abbiamo accettato, stipulato un contratto
+
+b) Esecuzione delle varie riunioni che ci hanno permesso di conoscere le richieste dell' azienda, in modo tale da creare un prodotto uguale a quello da loro immaginato
+
+c) Definizione del progetto completo e consegna idea prevista alla Clarè Company.
+
+d) Riunione tra colleghi per la suddivisione del lavoro. Questo ci permetterà di lavorare in modo efficiente e organizzaro
+
+e) Acquisto componenti necessari per lo sviluppo del Software
+
+f) Inzio lavoro. Ogni lavoratore dovrà dedicarsi al lavoro previsto, rispettando i temi di consegna prestabiliti
+
+g) Riunione per far verificare procedimento lavoro con azienda richiedente, questo ci permetterà di cambiare le ultime accortezze.
+
+h) Termine dei lavori e testing finale, verifica del corretto funzionamento dell' applicazione
+
+i) Consegna del progetto all' azienda Clarè Company
+
+
 ## 6) ANALISI DEI RISCHI 
 
 ## 7) PIANO LOGIO TEMPORALE
