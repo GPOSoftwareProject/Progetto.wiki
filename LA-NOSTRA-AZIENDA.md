@@ -4,23 +4,46 @@ Noi siamo la **InfoMaNoTech**, azienda italiana che si occupa della realizzazion
 
 ![LogoInfoMaNoTech](https://github.com/NoemiOssola/simulaAzienda/blob/master/logoIMNT.png?raw=true)
 
+### _L’unico modo per fare un gran lavoro è amare ciò che si fa. Se non l’hai ancora trovato, continua ad osservare. Non fermarti. Come tutte le questioni che riguardano il cuore, saprai quando lo trovi”_
+_**Steve Jobs.**_
+
+
+***
 
 **STORIA:**
 
-**InfoMaNoTech** è una tra le più importanti società di realizzazione progetti in Italia ed opera su tutto il territorio nazionale.
-La nostra azienda è nata nel 2007 a Torino grazie al sostegno di Oltre Venture e Fondazione Paideia, i due soci fondatori. Tra il 2008 e il 2014 si è ampliata prendendo il nome di InfoManoTech, che aggrega oggi l’interesse di aziende fra loro molto diverse ma accomunati dall'unico obiettivo di crescere la propria attività attraverso la pratica della creazione di un progetto.
+**InfoMaNoTech** nasce a Torino nel 2017 grazie all' amicizia tra tre studenti di informatica dell' istituto "Giuseppe Peano" di Torino. 
+
+L' azienda è giovane e innovativa. 
+
+_Perchè InfoMaNoTech?_
+
+Info = Info è la nostra passione per l' informatica, passione che ci ha fatto conoscere, diventare amici e creare una nostra azienza
+
+Ma = Marco e Marta
+
+No = Noemi
 
 ***
 
 **ETICA:**
 
-Vogliamo essere un'azienda chiara, semplice, innovativa e italiana, ispirata alla vita e ai desideri delle persone che credono nel futuro.
+La nostra azienda si basa su principi molto importanti quali umanità e fratellanza. 
+
+Inoltre ci impegnamo a salvaguardare il pianeta e i vari tipi di sfruttamento creando prodotti eticamente corretti.
+Stiamo attenti, ad esempio, nell' acquisto dei prodotti che utilizziamo.
+
+
 
 ***
 
 **PROGETTI FUTURI:**
-Il nostro progetto futuro comprende l'espansione della nostra azienda a livello internazionale.
-Momentaneamente ci stiamo occupando di un progetto di un nostro cliente l'azienda Clare' Company e ci stiamo impegnando a realizzare le loro richieste nel tempo richiesto.
+
+Il nostro progetto futuro è quella della realizzazione del software per la nota azienda Clarè Company, che ringraziamo per la fiducia data nei nostri confronti.
+
+Successivamente, incominceremo ad espanderci collaborando con altre aziende piccole e innovative, come la nostra. L' idea è quella di diventare internazionali.
+
+Cerchiamo ogni giorno di migliorarci e crediamo, anche una semplice critica costruttiva, ci faccia crescere.Perciò chiediamo a tutti i nostri clienti vari feedback per migliorarci ogni giorno di più.
 
 
 ***
