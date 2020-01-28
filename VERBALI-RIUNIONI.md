@@ -45,7 +45,7 @@ Verifica dell'avanzamento del progetto da parte dell'azienda cliente. Assegnamen
 ***
 
 
-# RIUNIONE 2:
+# RIUNIONE 3:
 
 ### DATA:
 
