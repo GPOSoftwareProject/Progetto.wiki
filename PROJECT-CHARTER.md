@@ -58,6 +58,10 @@ i) Consegna del progetto all' azienda Clarè Company
 
 ## 6) ANALISI DEI RISCHI 
 
+Hacking di film.
+Copyright.
+
+
 ## 7) PIANO LOGIO TEMPORALE
 
 ## 8) PIANO DEI COSTI
