@@ -43,7 +43,7 @@ b) Esecuzione delle varie riunioni che ci hanno permesso di conoscere le richies
 
 c) Definizione del progetto completo e consegna idea prevista alla Clarè Company.
 
-d) Riunione tra colleghi per la suddivisione del lavoro. Questo ci permetterà di lavorare in modo efficiente e organizzaro
+d) Riunione tra colleghi per la suddivisione del lavoro. Questo ci permetterà di lavorare in modo efficiente e organizzato
 
 e) Acquisto componenti necessari per lo sviluppo del Software
 
@@ -59,10 +59,13 @@ i) Consegna del progetto all' azienda Clarè Company
 ## 6) ANALISI DEI RISCHI 
 
 Hacking di film.
+
 Copyright.
 
 
-## 7) PIANO LOGIO TEMPORALE
+## 7) PIANO LOGICO TEMPORALE
+
+https://www.officetimeline.com/online/gantt-chart-maker
 
 ## 8) PIANO DEI COSTI
 
