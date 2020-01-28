@@ -45,15 +45,23 @@ Verifica dell'avanzamento del progetto da parte dell'azienda cliente. Assegnamen
 ***
 
 
-## RIUNIONE 3:
+# RIUNIONE 2:
 
-DATA: 
+### DATA:
 
-ELENCO PARTECIPANTI: ....
+16/01/2020
 
-IDEE PROPOSTE: ....
+### ELENCO PARTECIPANTI:
 
-CONCLUSIONI: ....
+Ossola Noemi, Cavallone Marco, Muià Marta, Giorgi Enrico, D'Apice Sara, Cilurzo Francesco.
+
+### IDEE PROPOSTE:
+
+Presentazione del project charter all'azienda cliente.
+
+### CONCLUSIONI:
+
+Presentazione delle nuove funzionalità del programma a tutti i membri della riunione presenti. Concordata nuova data di presentazione dell'applicazione mobile. L'azienda cliente ha subito menzionato il buon avanzamento del progetto
 
 
 ***
