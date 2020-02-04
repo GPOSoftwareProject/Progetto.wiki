@@ -19,7 +19,7 @@ I benefici attesi è possibili consultarli nella sezione `VERBALI`. Essi sono st
 
 **OBIETTIVO SECONDARI**: 
 
-1. Il cliente deve autenticarsi attraverso i suoi dati personali quali: nome, cognome, data di nascita, sesso, codice fiscale e preferenze cinematografiche.
+1. Il cliente deve registrarsi attraverso i suoi dati personali quali: nome, cognome, data di nascita, sesso, codice fiscale e preferenze cinematografiche. Per utenticarsi è necessario solo nome utente e password
 
 2. Il server deve, dopo aver ricevuto una richiesta da parte del cliente, riferire alcuni dati riguardanti il film ricercato. Queste informazioni sono: titolo, genere, durata, regista, attori, casa cinematografica, link per la visione del trailer, link per acquisto, valutazione dei clienti, valutazione di critici.
 
