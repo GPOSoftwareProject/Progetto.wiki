@@ -31,6 +31,8 @@ I benefici attesi è possibili consultarli nella sezione `VERBALI`. Essi sono st
 
 Per la realizzazione del progetto sono necessari i seguenti attori:
 
+![Organigramma](https://raw.githubusercontent.com/GPOSoftwareProject/Progetto/master/Organigramma.png)
+
 ## 5) AMBITO DEL PROGETTO
 
 _Scomposizione del progetto:_
