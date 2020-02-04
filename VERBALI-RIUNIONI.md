@@ -61,7 +61,7 @@ Presentazione del project charter all'azienda cliente.
 
 ### CONCLUSIONI:
 
-Presentazione delle nuove funzionalità del programma a tutti i membri della riunione presenti. Concordata nuova data di presentazione dell'applicazione mobile. L'azienda cliente ha subito menzionato il buon avanzamento del progetto
+Presentazione delle nuove funzionalità del programma a tutti i membri della riunione presenti. Concordata nuova data di presentazione dell'applicazione mobile. L'azienda cliente ha subito menzionato il buon avanzamento del progetto.
 
 
 ***
