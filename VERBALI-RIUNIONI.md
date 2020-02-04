@@ -6,7 +6,7 @@ Sezione che comprende tutti i **verbali delle riunioni** tenute per una migliore
 
 ### DATA:
 
-13/12/2019
+20/12/2019
 
 ### ELENCO PARTECIPANTI:
 
