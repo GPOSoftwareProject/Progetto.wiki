@@ -58,20 +58,24 @@ i) Consegna del progetto all' azienda Clarè Company
 
 Durante lo svolgimento del progetto potremmo incombere in diversi problemi, tra cui:
 
-- Non finire in tempo il progetto
+1. Non finire in tempo il progetto
 
-- Superare il budget
+2. Superare il budget
 
-- Attacchi dall'esterno:
-                * Hacking di film: è possibile che il sito possa essere hackerato e che i vari dati vengano rubati e 
-                                     messi in rete.
+3. Non soddisfare le richieste del cliente / Incomprensioni tra project character e cliente
 
-                * Copyright: il termine viene internazionalmente usato per indicare la normativa sul diritto d'autore 
-                               degli ordinamenti non di derivazione anglosassone.
+4.  
 
-                * Cracking: si intende anche la violazione di sistemi informatici collegati ad Internet o ad un'altra 
-                              rete, allo scopo di danneggiarli, di rubare informazioni oppure di sfruttare i servizi 
-                              telematici della vittima senza la sua autorizzazione.
+3. Attacchi dall'esterno:
+
+a)Hacking di film: è possibile che il sito possa essere hackerato e che i vari dati vengano rubati e messi in rete.
+
+b)Copyright: il termine viene internazionalmente usato per indicare la normativa sul diritto d'autore degli 
+             ordinamenti non di derivazione anglosassone.
+
+c)Cracking: si intende anche la violazione di sistemi informatici collegati ad Internet o ad un'altra rete, allo 
+            scopo di danneggiarli, di rubare informazioni oppure di sfruttare i servizi telematici della vittima senza la 
+            sua autorizzazione.
 
 
 ## 7) PIANO LOGICO TEMPORALE
