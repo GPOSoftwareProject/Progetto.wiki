@@ -58,18 +58,18 @@ i) Consegna del progetto all' azienda Clarè Company
 
 Durante lo svolgimento del progetto potremmo incombere in diversi problemi, tra cui:
 
-- **Non finire in tempo il progetto**
+- Non finire in tempo il progetto
 
-- **Superare il budget**
+- Superare il budget
 
--** Attacchi dall'esterno**:
-                * _Hacking di film_: è possibile che il sito possa essere hackerato e che i vari dati vengano rubati e 
+- Attacchi dall'esterno:
+                * Hacking di film: è possibile che il sito possa essere hackerato e che i vari dati vengano rubati e 
                                      messi in rete.
 
-                * _Copyright_: il termine viene internazionalmente usato per indicare la normativa sul diritto d'autore 
+                * Copyright: il termine viene internazionalmente usato per indicare la normativa sul diritto d'autore 
                                degli ordinamenti non di derivazione anglosassone.
 
-                * _Cracking_: si intende anche la violazione di sistemi informatici collegati ad Internet o ad un'altra 
+                * Cracking: si intende anche la violazione di sistemi informatici collegati ad Internet o ad un'altra 
                               rete, allo scopo di danneggiarli, di rubare informazioni oppure di sfruttare i servizi 
                               telematici della vittima senza la sua autorizzazione.
 
