@@ -65,10 +65,8 @@ Durante lo svolgimento del progetto potremmo incombere in diversi problemi, tra 
 2. Superare il budget
 
 3. Non soddisfare le richieste del cliente / Incomprensioni tra project character e cliente
-
-4.  
-
-3. Attacchi dall'esterno:
+ 
+4. Attacchi dall'esterno:
 
 a)Hacking di film: è possibile che il sito possa essere hackerato e che i vari dati vengano rubati e messi in rete.
 
