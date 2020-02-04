@@ -16,12 +16,10 @@ _**Steve Jobs.**_
 
 L' azienda è giovane e innovativa. 
 
-**_Perchè InfoMaNoTech?_**
+> _Perchè InfoMaNoTech?_
 
 Info = Info è la nostra passione per l' informatica, passione che ci ha fatto conoscere, diventare amici e creare una nostra azienza
-
 Ma = Marco e Marta
-
 No = Noemi
 
 ***
