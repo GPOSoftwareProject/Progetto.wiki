@@ -25,7 +25,7 @@ _Usa il box laterale per avere un esperienza migliore di navigazione, altrimenti
 
 
 [VERBALI RIUNIONI](https://github.com/GPOSoftwareProject/Progetto/wiki/VERBALI-RIUNIONI)
-`Conclusioni raggiunge`
+`Conclusioni raggiunte`
 
 ***
 
