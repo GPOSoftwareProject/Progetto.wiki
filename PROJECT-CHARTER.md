@@ -87,7 +87,9 @@ Da notare che la fase di pianificazione e la fase di progettazione richiedono ta
 
 ![GANTT](https://github.com/GPOSoftwareProject/Progetto/blob/master/Planning%20Roadmap.png)
 
-## 8) PIANO DEI COSTI
+## 9) PIANO DEI COSTI
+
+![PIANOCOSTI](https://github.com/GPOSoftwareProject/Progetto/blob/master/pianocosti.PNG)
 
 ## 9) PROCEDURE DI VERIFICA DELL' AVANZAMENTO LAVORI E DI COMUNICAZIONE
 
