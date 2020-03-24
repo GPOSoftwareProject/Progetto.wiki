@@ -65,19 +65,3 @@ Presentazione delle nuove funzionalità del programma a tutti i membri della riu
 
 
 ***
-
-
-## RIUNIONE 4:
-
-DATA: 
-
-ELENCO PARTECIPANTI: ....
-
-IDEE PROPOSTE: ....
-
-CONCLUSIONI: ....
-
-
-***
-
-
