@@ -79,7 +79,7 @@ c)Cracking: si intende anche la violazione di sistemi informatici collegati ad I
 
 ## 7) WBS
 
-
+![WBS](https://github.com/GPOSoftwareProject/Progetto/blob/master/WBS.PNG)
 
 ## 8) PIANO LOGICO TEMPORALE
 
