@@ -77,8 +77,11 @@ c)Cracking: si intende anche la violazione di sistemi informatici collegati ad I
             scopo di danneggiarli, di rubare informazioni oppure di sfruttare i servizi telematici della vittima senza la 
             sua autorizzazione.
 
+## 7) WBS
 
-## 7) PIANO LOGICO TEMPORALE
+
+
+## 8) PIANO LOGICO TEMPORALE
 
 https://www.officetimeline.com/online/gantt-chart-maker
 
