@@ -93,5 +93,5 @@ Da notare che la fase di pianificazione e la fase di progettazione richiedono ta
 
 Abbiamo ipotizzato che i diversi ruoli, in ordine di importanza, determinano lo stipendio mensile.
 
-## 9) PROCEDURE DI VERIFICA DELL' AVANZAMENTO LAVORI E DI COMUNICAZIONE
+
 
