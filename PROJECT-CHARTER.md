@@ -85,7 +85,7 @@ Da notare che la fase di pianificazione e la fase di progettazione richiedono ta
 
 ## 8) PIANO LOGICO TEMPORALE
 
-https://www.officetimeline.com/online/gantt-chart-maker
+![GANTT](https://github.com/GPOSoftwareProject/Progetto/blob/master/Planning%20Roadmap.png)
 
 ## 8) PIANO DEI COSTI
 
