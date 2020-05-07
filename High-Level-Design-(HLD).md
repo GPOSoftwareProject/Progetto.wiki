@@ -7,3 +7,4 @@ Il front-end sarà la parte grafica (GUI) del nostro progetto: questa definisce 
 
 * Semplice ed intuitiva
 * User Friendly
+* Supportata da dispositivi con MacOS
