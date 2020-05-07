@@ -6,3 +6,4 @@ Per realizzare il progetto richiesto dall'azienda Clarè Company, utilizzeremo u
 Il front-end sarà la parte grafica (GUI) del nostro progetto: questa definisce le modalità di rappresentazione e visualizzazione dei dati agli utenti finali. Dovrà essere implementata secondo diverse maniere:
 
 * Semplice ed intuitiva
+* User Friendly
