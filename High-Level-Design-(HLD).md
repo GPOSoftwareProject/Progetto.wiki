@@ -8,3 +8,8 @@ Il front-end sarà la parte grafica (GUI) del nostro progetto: questa definisce 
 * Semplice ed intuitiva
 * User Friendly
 * Supportata da dispositivi con MacOS
+
+## Back-End
+
+Il back-end sarà la parte nascosta che comprenderà il funzionamento progetto. Sarà prevalentemente composto da un database, contenente tutte le informazioni (i film) da ricercare. Anche quest'ultimo dovrà essere implementato secondo diverse maniere:
+
