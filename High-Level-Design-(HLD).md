@@ -19,3 +19,4 @@ Il back-end sarà la parte nascosta che comprenderà il funzionamento progetto. 
 
 ## Schema HLD
 
+![schemaHLD](https://github.com/GPOSoftwareProject/Progetto/blob/master/schemaHLD.PNG)
