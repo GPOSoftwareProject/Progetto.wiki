@@ -16,3 +16,7 @@ Il back-end sarà la parte nascosta che comprenderà il funzionamento progetto. 
 * Progettazione Concettuale
 * Progettazione Logica
 * Progettazione Fisica
+
+## Schema HLD
+
+![schemaHLD](https://imgur.com/a/TAaoqVE)
