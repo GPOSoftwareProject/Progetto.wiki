@@ -1,6 +1,6 @@
 ![](https://i.ibb.co/yYsmmGt/Untitled-Diagram.png)
 # HLD 
-## _High Level Design Document (Documento per l’architettura di alto livello) = documento tecnico di progettazione che scompone il progetto da realizzare in blocchi definendone le funzioni e le interazioni per ognuno di essi._
+## High Level Design Document (Documento per l’architettura di alto livello) = _documento tecnico di progettazione che scompone il progetto da realizzare in blocchi definendone le funzioni e le interazioni per ognuno di essi._
 
 ![](https://images.squarespace-cdn.com/content/v1/524ac046e4b0dcb06636c5de/1473166951301-6OUYEQUALZF2T7GH13OV/ke17ZwdGBToddI8pDm48kO1SvuGDxTZKaOkbHDooIApZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIpFaN6l5bNaRwV2xvbh4Elmop_STYfdBA0iVvFzz45kUKMshLAGzx4R3EDFOm1kBS/image-asset.jpeg)
 
@@ -10,7 +10,7 @@ Con l’HLD il Lead Developer **definisce in modo formale la suddivisione del pr
 Una volta definite le funzioni e le interazioni di ogni blocco, e completata l’assegnazione delle responsabilità’, ogni membro del gruppo dovrebbe poter iniziare il proprio lavoro con una certa autonomia. Una volta che i vari blocchi sono stati decisi, ci potranno essere delle specifiche aggiuntive, questa volta non dettate dalle esigenze del cliente, ma bensì’ da esigenze tecniche e scelte a cui tutto il team si dovrà’ allineare, come per esempio il linguaggio di programmazione
 
 # LLD 
-##_Low Level Design Document (Documento per l’architettura dettagliata) = processo di progettazione a livello di componente che segue un processo di affinamento graduale. Fornisce i dettagli e le definizioni per la logica effettiva per ogni componente del sistema._
+## Low Level Design Document (Documento per l’architettura dettagliata) = _processo di progettazione a livello di componente che segue un processo di affinamento graduale. Fornisce i dettagli e le definizioni per la logica effettiva per ogni componente del sistema._
 
 ![](https://jeanpaulva.files.wordpress.com/2011/11/image_thumb10.png?w=376&h=450)
 
